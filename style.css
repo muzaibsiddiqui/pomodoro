@@ -1,0 +1,72 @@
+body {
+    background-color: #f3d9b1;
+    font-family: 'Baloo 2', cursive;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+.fa-solid {
+    font-size: 50px;
+    color: maroon;
+    margin-left: 40px;
+    margin-top: 30px;
+}
+
+.top-area {
+    display: flex;
+    flex-direction: column;
+}
+
+h2 {
+    font-weight: 700px;
+    color: maroon;
+    text-align: center;
+    font-size: 40px;
+}
+
+.modes {
+    margin-top: 20px;
+}
+
+.mode-btn {
+    background: #fff;
+    color: maroon;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 25px;
+    margin: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.clock {
+    margin: 30px auto;
+}
+
+.clock img {
+    height: 100px;
+    margin: 0 10px;
+}
+
+.timer {
+    font-size: 70px;
+    font-weight: bolder;
+    color: #8b4513;
+    margin-top: 10px;
+}
+
+.controls {
+    margin-top: 20px;
+}
+
+.controls button {
+    background: none;
+    border: none;
+    font-size: 35px;
+    cursor: pointer;
+    margin: 0 10px;
+}
+
+ 
